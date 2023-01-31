@@ -99,7 +99,17 @@
         body: 'it was very cold and not much to do in bolton for New Years Eve'
       }
     }
-  }
+  },
+  ui: {
+    loading: true/false,
+    modal: true/false
+  },
+  errors: {
+    login: ["Incorrect username/password combination"],
+    listingForm: ["Listing title and/or description cannot be blank"],
+    reviewForm: ["Review rating and/or body cannot be blank"],
+  },
+  session: { currentUserID: 1 }
 }
 
 ```
