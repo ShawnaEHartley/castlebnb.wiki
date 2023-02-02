@@ -38,28 +38,6 @@
         latitude: '43.5571 N'
       }
     },
-    images: {
-      1: {
-        id: 1, 
-        url: 'ex1.img',
-        listing_id: 1
-      },
-      2: {
-        id: 2, 
-        url: 'ex2.img',
-        listing_id: 1
-      },
-      3: {
-        id: 3, 
-        url: 'ex3.img',
-        listing_id: 2
-      },
-      4: {
-        id: 4, 
-        url: 'ex4.img',
-        listing_id: 2
-      }
-    },
     reservations: {
       1: {
         id: 1,
