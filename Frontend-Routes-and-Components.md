@@ -12,4 +12,4 @@
 > * `ReviewForm`
 * `/rooms/:listingId`
 > * `ListingShowPage`
-> * `ReservationForm
+> * `ReservationForm`
